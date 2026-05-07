@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    width: 457px;
+    max-width: 400px;
+    text-align: center;
+}
+
+
+.tabs {
+    margin-bottom: 30px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.tabs span {
+    margin: 0 15px;
+    cursor: pointer;
+    color: #333;
+}
+
+
+.input-group {
+    background-color: #f4f0ff; 
+    border-radius: 10px;
+    padding: 8px 15px;
+    margin-bottom: 15px;
+    text-align: left;
+    position: relative;
+}
+
+.input-group label {
+    display: block;
+    font-size: 11px;
+    color: #9b89b3;
+}
+
+.input-group input {
+    border: none;
+    background: transparent;
+    width: 90%;
+    outline: none;
+    font-size: 14px;
+    padding: 4px 0;
+}
+
+.input-group i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-style: normal;
+    color: #9b89b3;
+}
+
+.checkbox-group {
+    text-align: left;
+    margin: 15px 0;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-group input {
+    margin-right: 10px;
+    accent-color: #a362e1;
+}
+
+
+.btn-login {
+    background-color: #a362e1;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+
+.btn-login:hover {
+    background-color: #8e4fd1;
+}
+
+
+.divider {
+    position: relative;
+    margin: 25px 0;
+}
+
+.divider hr {
+    border: none;
+    border-top: 1px solid #eee;
+}
+
+.forgot-pass {
+    font-size: 12px;
+    color: #333;
+    text-decoration: none;
+    background: white;
+    padding: 0 10px;
+}
+
+
+.btn-google {
+    width: 100%;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-google img {
+    width: 18px;
+}
+
+.btn-google:hover {
+    background-color: #f9f9f9;
+}
